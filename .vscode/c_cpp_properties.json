@@ -1,0 +1,17 @@
+{
+    // IntelliSense for the Microsoft C/C++ extension. CodeLLDB ignores this
+    // file; its code completion works out of the box once build-debug/ exists.
+    // The build is a plain Makefile, so there is no compile_commands.json to
+    // read; the includePath and defines below mirror what the Makefile passes.
+    "configurations": [
+        {
+            "name": "Linux",
+            "compilerPath": "/usr/bin/gcc",
+            "includePath": ["${workspaceFolder}/src", "${workspaceFolder}/tests"],
+            "defines": ["_GNU_SOURCE"],
+            "cStandard": "c23",
+            "intelliSenseMode": "linux-gcc-x64"
+        }
+    ],
+    "version": 4
+}
