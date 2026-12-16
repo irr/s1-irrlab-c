@@ -7,11 +7,13 @@ port = 1970
 
 # Most capable model: receives prompts the decider judges complex.
 [top]
-base_url = "https://openrouter.ai/api/v1"
-model    = "z-ai/glm-5.4"
-api_key  = "{env:OPENROUTER_API_KEY}"
-timeout_secs      = 600                    # optional; omitted = wait forever
-max_output_tokens = 32000                  # optional; clamps the client's max_tokens
+# base_url = "https://openrouter.ai/api/v1"
+# model    = "z-ai/glm-5.4"
+# api_key  = "{env:OPENROUTER_API_KEY}"
+# timeout_secs      = 600                    # optional; omitted = wait forever
+base_url = "http://192.168.1.192:8888/v1"
+model    = "DeepSeek-V4.1-Flash-1214"
+max_output_tokens = 32000
 
 # Light model: receives everything else.
 [flash]
